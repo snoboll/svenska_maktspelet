@@ -1,0 +1,109 @@
+{
+  "provinces": [
+    {
+      "name": "Blekinge",
+      "population": 158949,
+      "mandates": 5
+    },
+    {
+      "name": "Dalarna",
+      "population": 288338,
+      "mandates": 9
+    },
+    {
+      "name": "Gotland",
+      "population": 61081,
+      "mandates": 2
+    },
+    {
+      "name": "Gävleborg",
+      "population": 287233,
+      "mandates": 9
+    },
+    {
+      "name": "Halland",
+      "population": 344847,
+      "mandates": 10
+    },
+    {
+      "name": "Jämtland",
+      "population": 132593,
+      "mandates": 4
+    },
+    {
+      "name": "Jönköping",
+      "population": 369822,
+      "mandates": 11
+    },
+    {
+      "name": "Kalmar",
+      "population": 247402,
+      "mandates": 8
+    },
+    {
+      "name": "Kronoberg",
+      "population": 204369,
+      "mandates": 6
+    },
+    {
+      "name": "Norrbotten",
+      "population": 248421,
+      "mandates": 8
+    },
+    {
+      "name": "Skåne",
+      "population": 1421781,
+      "mandates": 46
+    },
+    {
+      "name": "Stockholm",
+      "population": 2469395,
+      "mandates": 79
+    },
+    {
+      "name": "Södermanland",
+      "population": 302838,
+      "mandates": 10
+    },
+    {
+      "name": "Uppsala",
+      "population": 404589,
+      "mandates": 12
+    },
+    {
+      "name": "Värmland",
+      "population": 283838,
+      "mandates": 9
+    },
+    {
+      "name": "Västerbotten",
+      "population": 278729,
+      "mandates": 8
+    },
+    {
+      "name": "Västernorrland",
+      "population": 242148,
+      "mandates": 8
+    },
+    {
+      "name": "Västmanland",
+      "population": 281313,
+      "mandates": 8
+    },
+    {
+      "name": "Västra Götaland",
+      "population": 1767015,
+      "mandates": 57
+    },
+    {
+      "name": "Örebro",
+      "population": 308144,
+      "mandates": 9
+    },
+    {
+      "name": "Östergötland",
+      "population": 472288,
+      "mandates": 14
+    }
+  ]
+}
